@@ -63,26 +63,26 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-919%20hrs-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.13%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.14%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
-🌆 Daytime                438 commits         ████████░░░░░░░░░░░░░░░░░   32.49 % 
-🌃 Evening                579 commits         ███████████░░░░░░░░░░░░░░   42.95 % 
-🌙 Night                  211 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+🌞 Morning                120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+🌆 Daytime                438 commits         ████████░░░░░░░░░░░░░░░░░   32.02 % 
+🌃 Evening                599 commits         ███████████░░░░░░░░░░░░░░   43.79 % 
+🌙 Night                  211 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
 ```
-📅 **I'm Most Productive on Friday** 
+📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   122 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-Tuesday                  221 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Wednesday                259 commits         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-Thursday                 143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-Friday                   264 commits         █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
-Saturday                 192 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
-Sunday                   147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+Monday                   122 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
+Tuesday                  232 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Wednesday                268 commits         █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+Thursday                 143 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+Friday                   264 commits         █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
+Saturday                 192 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.04 % 
+Sunday                   147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
 ```
 
 
@@ -90,11 +90,11 @@ Sunday                   147 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    9 hrs 48 mins       ███████████████░░░░░░░░░░   60.89 % 
-Go                       2 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
-Java Properties          1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
-TypeScript               43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
-Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Other                    14 hrs 58 mins      █████████████████░░░░░░░░   66.49 % 
+Go                       2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
+Java Properties          1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+Git                      51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+Kotlin                   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
 ```
 
 **I Mostly Code in TypeScript** 
