@@ -90,11 +90,11 @@ Sunday                   147 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 59 mins       ██████████████░░░░░░░░░░░   57.11 % 
-Go                       2 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   24.71 % 
-TypeScript               43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Markdown                 42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
-Bash                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+Other                    21 hrs 17 mins      ████████████████████░░░░░   81.69 % 
+Go                       2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+JSON                     1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+TypeScript               47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Bash                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 ```
 
 **I Mostly Code in TypeScript** 
