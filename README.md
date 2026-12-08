@@ -63,26 +63,26 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-920%20hrs%2047%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.17%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.15%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                120 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
-🌆 Daytime                461 commits         ████████░░░░░░░░░░░░░░░░░   33.05 % 
-🌃 Evening                599 commits         ███████████░░░░░░░░░░░░░░   42.94 % 
-🌙 Night                  215 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
+🌞 Morning                274 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+🌆 Daytime                956 commits         █████████░░░░░░░░░░░░░░░░   35.10 % 
+🌃 Evening                1075 commits        ██████████░░░░░░░░░░░░░░░   39.46 % 
+🌙 Night                  419 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
 ```
-📅 **I'm Most Productive on Wednesday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   122 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
-Tuesday                  232 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
-Wednesday                268 commits         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-Thursday                 149 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
-Friday                   268 commits         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-Saturday                 201 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
-Sunday                   155 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Monday                   218 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+Tuesday                  577 commits         █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
+Wednesday                532 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Thursday                 293 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
+Friday                   500 commits         █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+Saturday                 361 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
+Sunday                   243 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
 ```
 
 
@@ -90,10 +90,10 @@ Sunday                   155 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    10 hrs 58 mins      ██████████████████████░░░   86.02 % 
-JSON                     1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.30 % 
-Go                       11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
-Docker                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Other                    10 hrs 29 mins      █████████████████████░░░░   85.48 % 
+JSON                     1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
+Go                       11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Docker                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
