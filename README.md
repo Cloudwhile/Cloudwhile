@@ -90,11 +90,7 @@ Sunday                   160 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Bash                     10 mins             ████████████████░░░░░░░░░   63.28 % 
-Other                    2 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-Python                   2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Java                     1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Java                     1 min               █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
