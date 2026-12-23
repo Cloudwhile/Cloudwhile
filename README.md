@@ -61,7 +61,7 @@
   <br />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-921%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-921%20hrs%2041%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.20%20million%20lines%20of%20code-blue?style=flat)
 
@@ -90,9 +90,9 @@ Sunday                   160 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 28 mins       ████████████████████░░░░░   78.35 % 
-Markdown                 23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
-PHP                      17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
+Other                    3 hrs 28 mins       █████████████████████░░░░   83.52 % 
+Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
+PHP                      17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
 ```
 
 **I Mostly Code in TypeScript** 
